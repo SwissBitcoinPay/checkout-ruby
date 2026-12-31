@@ -18,7 +18,7 @@ end
 
 # RuboCop, in a group of its own: the CI's test jobs install without it (BUNDLE_WITHOUT=lint).
 group :lint do
-  gem "rubocop", "1.92.3"
+  gem "rubocop", "1.93.0"
   gem "rubocop-minitest", "0.41.0"
   # RuboCop's dependencies with a C extension, at the versions Ruby 4.0.10 ships (json and prism
   # its default gems, racc a bundled one): on Ruby 4.0.10, the CI's lint job compiles nothing.
