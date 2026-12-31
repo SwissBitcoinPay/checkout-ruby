@@ -701,9 +701,9 @@ the call waits half a second for it to stop: a client that does not is left behi
 | Ruby's own `socket`                                           | Ruby's                      | The TCP connections of the gem's HTTP client (HTTP/1.1, its own: no redirect, every part of an answer bounded) and WebSocket client (RFC 6455, its own: no compression).   |
 
 Nothing else at run time. Development only, pinned exactly in `Gemfile.lock` (with their
-checksums): minitest 5.27.0 (the tests), rake 13.4.2 (the checks), RuboCop 1.92.2 with
-rubocop-minitest 0.41.0 (format and lint), and RuboCop's own json 2.18.0, parser 3.3.13.0, prism
-1.8.2 and racc 1.8.1, held at the versions Ruby 4.0.9 ships so that the CI compiles nothing.
+checksums): minitest 5.27.0 (the tests), rake 13.4.2 (the checks), RuboCop 1.92.3 with
+rubocop-minitest 0.41.0 (format and lint), and RuboCop's own json 2.18.3, parser 3.3.14.0, prism
+1.8.2 and racc 1.8.1, held at the versions Ruby 4.0.10 ships so that the CI compiles nothing.
 
 ## Development
 

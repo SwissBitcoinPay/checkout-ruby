@@ -5,7 +5,7 @@
 #   .github/ci/bundle.sh tests   the gems of the tests and the package (the job sets
 #                                BUNDLE_WITHOUT=lint): none has a C extension to build (ffi's
 #                                is prebuilt for x86_64-linux-gnu)
-#   .github/ci/bundle.sh lint    every gem, on Ruby 4.0.9: RuboCop's json and prism are its default
+#   .github/ci/bundle.sh lint    every gem, on Ruby 4.0.10: RuboCop's json and prism are its default
 #                                gems, racc a bundled one, at the versions the Gemfile pins. Bundler
 #                                would still fetch and build the default ones, so every gem is
 #                                fetched first (`bundle cache`), the .gem of those two set aside,

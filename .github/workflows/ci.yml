@@ -40,8 +40,8 @@ jobs:
     env:
       # The newest Ruby (ruby/ruby-builder's build for Ubuntu 24.04 x64), whose default gems are
       # RuboCop's json and prism (Gemfile). Never named RUBY: Rake runs ENV["RUBY"] as Ruby itself.
-      RUBY_RELEASE: 4.0.9
-      RUBY_RELEASE_SHA256: 046d1422e1be5575eadd55323c85c3efbeaee8c8e1c1bfccee343e28619cb3b3
+      RUBY_RELEASE: 4.0.10
+      RUBY_RELEASE_SHA256: 1b8d7923945f7e2229e3e71af7be1a48a5e497d120e367f4e5ee15f80389b595
     steps:
       # RUNNER_TEMP is the job's own directory, emptied at its start and end: temporary files, and
       # the tools and caches the job installs, go there. Set here: the job's `env` cannot read the
