@@ -28,7 +28,7 @@ updates:
       bundler:
         patterns: ["*"]
     ignore:
-      # Held at the versions Ruby 4.0.9, the CI's, ships (Gemfile): the CI compiles no C extension.
+      # Held at the versions Ruby 4.0.10, the CI's, ships (Gemfile): the CI compiles no C extension.
       # They follow that Ruby (.github/workflows/ci.yml).
       - dependency-name: json
       - dependency-name: prism
