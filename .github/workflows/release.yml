@@ -64,9 +64,9 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     # The protected environment (required reviewers: a maintainer approves each release). The
-    # gem's trusted publisher on RubyGems.org is sattleme/checkout-ruby, release.yml, environment
-    # rubygems: RubyGems.org exchanges this job's OIDC token, and no other, for a short-lived key
-    # (.github/ci/rubygems_key.rb).
+    # gem's trusted publisher on RubyGems.org is SwissBitcoinPay/checkout-ruby, release.yml,
+    # environment rubygems: RubyGems.org exchanges this job's OIDC token, and no other, for a
+    # short-lived key (.github/ci/rubygems_key.rb).
     environment:
       name: rubygems
       url: https://rubygems.org/gems/sattleme-checkout

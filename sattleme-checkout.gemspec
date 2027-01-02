@@ -15,10 +15,10 @@ Gem::Specification.new do |spec|
   spec.homepage = "https://sattle.me"
   spec.metadata = {
     "homepage_uri" => "https://sattle.me",
-    "source_code_uri" => "https://github.com/sattleme/checkout-ruby",
-    "changelog_uri" => "https://github.com/sattleme/checkout-ruby/blob/main/CHANGELOG.md",
-    "bug_tracker_uri" => "https://github.com/sattleme/checkout-ruby/issues",
-    "documentation_uri" => "https://github.com/sattleme/checkout-ruby#readme",
+    "source_code_uri" => "https://github.com/SwissBitcoinPay/checkout-ruby",
+    "changelog_uri" => "https://github.com/SwissBitcoinPay/checkout-ruby/blob/main/CHANGELOG.md",
+    "bug_tracker_uri" => "https://github.com/SwissBitcoinPay/checkout-ruby/issues",
+    "documentation_uri" => "https://github.com/SwissBitcoinPay/checkout-ruby#readme",
     "rubygems_mfa_required" => "true",
     "allowed_push_host" => "https://rubygems.org"
   }
