@@ -16,7 +16,7 @@ wallet, or both), its declaration in the merchant's registry, and the check of i
 - Amounts are exact: strings of digits (sats, a currency's minor units), never floating-point.
 
 The protocol is specified, for implementations in other languages, in
-[sattleme/checkout-spec](https://github.com/sattleme/checkout-spec) (`SPEC.md`), with conformance
+[SwissBitcoinPay/checkout-spec](https://github.com/SwissBitcoinPay/checkout-spec) (`SPEC.md`), with conformance
 vectors every implementation passes. This version implements its version 1.0.0 (`spec/PIN.json`).
 
 ## Requirements
@@ -720,7 +720,7 @@ The tests run local Nostr relays (in-process WebSocket servers) and fakes of bre
 rate sources, of mempool.space and of a merchant's Bitcoin node (REST and WebSocket) and of
 BlockCypher, reached through the injected HTTP and WebSocket clients: no network.
 
-`spec/` is a copy of [sattleme/checkout-spec](https://github.com/sattleme/checkout-spec) pinned to
+`spec/` is a copy of [SwissBitcoinPay/checkout-spec](https://github.com/SwissBitcoinPay/checkout-spec) pinned to
 one commit (`spec/PIN.json`, checked file by file by `bundle exec rake spec:check` and the tests),
 never edited here. Its vectors are what the tests check the gem against: the conformance vectors,
 the official NIP-44 vectors, the merchant's app's vectors (`spec/vectors/app/app.json`) and the
@@ -743,7 +743,7 @@ that its commit is on `main`, and publishes the gem to RubyGems.org in a job bou
 environment `rubygems` (required reviewers: a maintainer approves each release). It publishes by
 trusted publishing: RubyGems.org exchanges that job's OIDC token for a short-lived key, and no key
 is stored anywhere. To set it up once: on RubyGems.org, the gem's trusted publisher
-`sattleme/checkout-ruby`, workflow `release.yml`, environment `rubygems`; on GitHub, the environment
+`SwissBitcoinPay/checkout-ruby`, workflow `release.yml`, environment `rubygems`; on GitHub, the environment
 `rubygems` with its required reviewers, and a ruleset that lets only maintainers create `v*` tags.
 The exchange names the RubyGems.org account that owns the gem, by its immutable ID
 (`RUBYGEMS_OWNER` in `release.yml`): RubyGems.org creates the gem, at its first release, only from
